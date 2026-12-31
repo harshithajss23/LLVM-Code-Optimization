@@ -169,62 +169,6 @@ Visual Studio Code is used as the code editor for writing, editing, and managing
 
 Graphs and charts are used to represent instruction counts and optimization comparisons in an understandable format.
 
-### 7.1 Block Diagram of the Proposed System
-
-```text
-       +------------------------+
-       |   Traffic Dataset      |
-       +------------------------+
-                  |
-                  v
-       +------------------------+
-       |   Input C Program      |
-       +------------------------+
-                  |
-                  v
-       +------------------------+
-       |   MLIR Representation  |
-       +------------------------+
-                  |
-                  v
-       +------------------------+
-       |    MLIR Optimization   |
-       +------------------------+
-                  |
-                  v
-       +------------------------+
-       |   LLVM Dialect         |
-       +------------------------+
-                  |
-                  v
-       +------------------------+
-       |   LLVM IR Generation   |
-       +------------------------+
-                  |
-                  v
-       +------------------------+
-       |   LLVM Optimization    |
-       +------------------------+
-                  |
-                  v
-       +------------------------+
-       |  Performance Analysis  |
-       +------------------------+
-                  |
-                  v
-       +------------------------+
-       |  Results Comparison    |
-       +------------------------+
-                  |
-                  v
-       +------------------------+
-       |  Streamlit Dashboard   |
-       +------------------------+
-
-
-
-
-
 ## 9. Implementation
 
 The project is implemented using MLIR and LLVM to perform code optimization and performance analysis. The implementation is divided into the following modules.
