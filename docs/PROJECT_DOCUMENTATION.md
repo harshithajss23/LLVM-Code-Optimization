@@ -223,6 +223,8 @@ Graphs and charts are used to represent instruction counts and optimization comp
 
 
 
+
+
 ## 9. Implementation
 
 The project is implemented using MLIR and LLVM to perform code optimization and performance analysis. The implementation is divided into the following modules.
